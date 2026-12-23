@@ -7,7 +7,8 @@ Commercial prompt patterns, real-brand label-fidelity checks, live per-second cr
 - **Try Online**: https://plykit.ai/seedance-2-6-flash?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-flash-prompts
 - **Flagship 2.6 (4K / ~50 refs)**: https://plykit.ai/seedance-2-6?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-flash-prompts
 - **Live Templates**: [Coffee Bar Ad](https://plykit.ai/templates/s26f-coffee-bar-ad?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-flash-prompts) · [Skincare UGC Reel](https://plykit.ai/templates/s26f-skincare-ugc-reel?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-flash-prompts) · [5-Hook Batch Tester](https://plykit.ai/templates/s26f-5hook-batch-tester?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-flash-prompts)
-- **Live Modes (`S1_CORE`)**: `text-to-video`, `image-to-video`, `first-last-frame` *(video-input `reference-to-video`, video editing, and clip extension stay gated off in the initial launch)*
+- **Launch Videos (EN/ZH-CN captions)**: [16:9 Launch Trailer](https://youtu.be/OvEEQppO15Q) · [9:16 Shorts](https://youtube.com/shorts/hrY8OzOSgKU)
+- **Live Modes**: `text-to-video`, `image-to-video`, `first-last-frame` *(video-input `reference-to-video`, video editing, and clip extension are not yet enabled in the current release)*
 - **Verified Pricing & Credits**: **720p = `90 cr/s`** (`4s = 360 cr`, `5s = 450 cr`, `8s = 720 cr`) · **1080p = `180 cr/s`** (`4s = 720 cr`, `5s = 900 cr`, `8s = 1,440 cr`). Flagship Seedance 2.6 720p anchor is `190 cr/s` (**52.6% lower per second** on Flash; 1080p is `180` vs `440 cr/s`, **59.1% lower**). Native audio on/off costs the exact same rate; held credits auto-refund on technical failure or safety block.
 
 > Demo packaging rule: Every prompt in this repo uses lowercase `plykit.ai` as the neutral packaging label so results stay clean, reusable, and free of third-party trademarks. Replace `plykit.ai` with your own brand mark when running your shots.
@@ -51,7 +52,7 @@ Commercial prompt patterns, real-brand label-fidelity checks, live per-second cr
 |---|---|---|
 | **Final 4K master delivery** | Flash caps at `1080p` (`720p` and `1080p` only) | Switch winning shots to Flagship Seedance 2.6 |
 | **Ultra-cheap `480p` rough drafts** | Flash does not offer a `480p` tier | Use Seedance 2.5 when `480p` blocking is enough |
-| **Video-input R2V, editing, or extension** | Video-input R2V is gated off in `S1_CORE`; editing and extension stay closed | Use `image-to-video` / `first-last-frame` on Flash or Flagship 2.6 |
+| **Video-input R2V, editing, or extension** | Video-input R2V is not yet enabled in the current release; editing and extension stay closed | Use `image-to-video` / `first-last-frame` on Flash or Flagship 2.6 |
 | **More than ~20 reference assets** | Reference capacity is narrowed (~20 vs ~50 on flagship) | Use Flagship Seedance 2.6 |
 | **Tiny curved micro-print or macro jewelry** | Fine curved typography can soften during fast motion | Slow the move, enlarge print, or shoot real macro |
 

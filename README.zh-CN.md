@@ -7,7 +7,8 @@
 - **在线体验**：https://plykit.ai/zh/seedance-2-6-flash?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-flash-prompts
 - **旗舰版 Seedance 2.6（4K / ~50 参考）**：https://plykit.ai/seedance-2-6?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-flash-prompts
 - **已上线模板**：[精品咖啡馆广告](https://plykit.ai/templates/s26f-coffee-bar-ad?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-flash-prompts) · [竖屏护肤 UGC 短片](https://plykit.ai/templates/s26f-skincare-ugc-reel?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-flash-prompts) · [5 钩子批量测款](https://plykit.ai/templates/s26f-5hook-batch-tester?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-flash-prompts)
-- **已开放模式（`S1_CORE`）**：`text-to-video`、`image-to-video`、`first-last-frame`（*含视频输入的 R2V、视频编辑与视频续写在首版暂未开放*）
+- **发布视频（含中英双语字幕）**：[16:9 预告片](https://youtu.be/OvEEQppO15Q) · [9:16 Shorts 短片](https://youtube.com/shorts/hrY8OzOSgKU)
+- **已开放模式**：`text-to-video`、`image-to-video`、`first-last-frame`（*含视频输入的 R2V、视频编辑与视频续写在当前线上版暂未开放*）
 - **核定积分与计费**：**720p = `90 积分/秒`**（`4s = 360`、`5s = 450`、`8s = 720`）· **1080p = `180 积分/秒`**（`4s = 720`、`5s = 900`、`8s = 1,440`）。对照旗舰版 2.6 的 720p（`190 积分/秒`），**每秒低 52.6%**（1080p 为 `180` vs `440`，低 **59.1%**）。原生音频开关同价；遇技术故障或安全拦截自动退分。
 
 > 示范包装规则：本仓库所有示例包装均统一使用小写 `plykit.ai` 作为中性文字占位，杜绝第三方商标污染。实际投放时直接替换为你的品牌名即可。
@@ -51,7 +52,7 @@
 |---|---|---|
 | **最终 4K 主视觉成片** | 仅支持 `720p / 1080p`，无 `4K` 档 | 跑出胜出创意后切回旗舰 Seedance 2.6 |
 | **极低成本 `480p` 走位草稿** | 无 `480p` 档位 | 需要 `480p` 草稿时看 Seedance 2.5 |
-| **含视频参考 R2V / 原片编辑 / 续写** | `S1_CORE` 首版暂未开放视频输入 R2V，编辑与续写关闭 | 改用图生视频 / 首尾帧，或旗舰 Seedance 2.6 |
+| **含视频参考 R2V / 原片编辑 / 续写** | 当前线上版暂未开放视频输入 R2V，编辑与续写关闭 | 改用图生视频 / 首尾帧，或旗舰 Seedance 2.6 |
 | **单镜超过约 20 项参考资产** | 多参考上限收窄（约 20 vs 旗舰约 50） | 切回旗舰 Seedance 2.6 |
 | **极小弧面文字或珠宝精细反光** | 快速运镜容易出现细字发糊或光泽失真 | 放慢运镜、放大字体或直接实拍微距 |
 
