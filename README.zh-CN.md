@@ -8,6 +8,7 @@
 - **旗舰版 Seedance 2.6（4K / ~50 参考）**：https://plykit.ai/seedance-2-6?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-flash-prompts
 - **已上线模板**：[精品咖啡馆广告](https://plykit.ai/templates/s26f-coffee-bar-ad?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-flash-prompts) · [竖屏护肤 UGC 短片](https://plykit.ai/templates/s26f-skincare-ugc-reel?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-flash-prompts) · [5 钩子批量测款](https://plykit.ai/templates/s26f-5hook-batch-tester?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-flash-prompts)
 - **发布视频（含中英双语字幕）**：[16:9 预告片](https://youtu.be/eMUH4CPtNho) · [9:16 Shorts 短片](https://youtube.com/shorts/hpwKbl4g8JM)
+- **对比与实战攻略**：[Seedance 2.6 vs 2.6 Flash 对比](https://plykit.ai/zh/compare/seedance-2-6-vs-seedance-2-6-flash?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-flash-prompts) · [工作流实战攻略](https://plykit.ai/zh/posts/seedance-2-6-flash-workflow-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-flash-prompts)
 - **已开放模式**：`text-to-video`、`image-to-video`、`first-last-frame`（*含视频输入的 R2V、视频编辑与视频续写在当前线上版暂未开放*）
 - **核定积分与计费**：**720p = `90 积分/秒`**（`4s = 360`、`5s = 450`、`8s = 720`）· **1080p = `180 积分/秒`**（`4s = 720`、`5s = 900`、`8s = 1,440`）。对照旗舰版 2.6 的 720p（`190 积分/秒`），**每秒低 52.6%**（1080p 为 `180` vs `440`，低 **59.1%**）。原生音频开关同价；遇技术故障或安全拦截自动退分。
 
