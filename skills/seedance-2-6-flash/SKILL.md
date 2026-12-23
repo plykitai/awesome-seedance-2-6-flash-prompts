@@ -1,6 +1,6 @@
 ---
 name: seedance-2-6-flash
-description: Commercial prompt patterns, live 90/180 cr/s pricing rules, and honest S1_CORE boundaries for Seedance 2.6 Flash on Plykit (/seedance-2-6-flash).
+description: Commercial prompt patterns, live 90/180 cr/s pricing rules, and honest current-release boundaries for Seedance 2.6 Flash on Plykit (/seedance-2-6-flash).
 ---
 
 # Seedance 2.6 Flash Commercial Guide
@@ -8,7 +8,7 @@ description: Commercial prompt patterns, live 90/180 cr/s pricing rules, and hon
 ## Summary
 Use Seedance 2.6 Flash for fast 4–30 second `720p` or `1080p` commercial video tests with native synchronized audio. Per-second credits are **52.6% lower** at `720p` (`90` vs `190 cr/s`) and **59.1% lower** at `1080p` (`180` vs `440 cr/s`) than Flagship Seedance 2.6.
 
-## Live Modes & Pricing (`S1_CORE`)
+## Live Modes & Pricing (Current Release)
 - **Live Modes**: `text-to-video`, `image-to-video`, `first-last-frame`.
 - **Gated Off**: `reference-to-video:video-input`, `video-editing`, `video-extension` stay closed in the initial launch.
 - **Duration**: Explicit whole seconds `4`–`30` (`auto` is rejected).

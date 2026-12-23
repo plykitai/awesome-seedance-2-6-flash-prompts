@@ -35,7 +35,7 @@
         "source_type": "first_party_shot_brief_v3_hero",
         "source_url": "https://plykit.ai/seedance-2-6-flash",
         "license": "MIT",
-        "verified_mode": "text-to-video (LIVE S1_CORE; V3 Hero QA PASS; 3 crisp cuts, lip-synced dialogue, plykit.ai sharp; 90 cr/s 720p vs 190 cr/s Flagship 2.6)",
+        "verified_mode": "text-to-video (LIVE; V3 Hero QA PASS; 3 crisp cuts, lip-synced dialogue, plykit.ai sharp; 90 cr/s 720p vs 190 cr/s Flagship 2.6)",
         "recorded_at": "2026-12-23",
         "takedown_contact": "hello@plykit.ai"
       },
@@ -64,7 +64,7 @@
         "source_type": "first_party_shot_brief_v3_hero",
         "source_url": "https://plykit.ai/seedance-2-6-flash",
         "license": "MIT",
-        "verified_mode": "image-to-video (LIVE S1_CORE; V3 Hero QA PASS; natural skin texture, sharp closing slate label; minor handheld label softness mid-motion)",
+        "verified_mode": "image-to-video (LIVE; V3 Hero QA PASS; natural skin texture, sharp closing slate label; minor handheld label softness mid-motion)",
         "recorded_at": "2026-12-23",
         "takedown_contact": "hello@plykit.ai"
       },
@@ -92,7 +92,7 @@
         "source_type": "first_party_shot_brief_v3_hero",
         "source_url": "https://plykit.ai/seedance-2-6-flash",
         "license": "MIT",
-        "verified_mode": "reference-to-video preprod showcase ONLY (video-input R2V gated OFF in S1_CORE; recreate via image-to-video; crisp audio; honest twin-can quirk at t=2.7-3.8s)",
+        "verified_mode": "reference-to-video preprod showcase ONLY (video-input R2V not enabled in current release; recreate via image-to-video; crisp audio; honest twin-can quirk at t=2.7-3.8s)",
         "recorded_at": "2026-12-23",
         "takedown_contact": "hello@plykit.ai"
       },
@@ -645,7 +645,7 @@
     "wave2_curated_attributed_showcases": 15
   },
   "takedown_policy": "TAKEDOWN.md",
-  "release_variant": "S1_CORE",
+  "release_variant": "current_release",
   "gated_modes": [
     "reference-to-video:video-input",
     "video-editing",
